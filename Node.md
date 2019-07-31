@@ -1,1 +1,0 @@
-- 비동기 방식을 사용하는 이벤트 기반 입출력모델(Event driven, Non-blcking I/O model)을 사용한다.
